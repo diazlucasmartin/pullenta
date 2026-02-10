@@ -1,0 +1,822 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pullenta – Trabaja duro para una vida mejor</title>
+
+    <!-- 
+    - favicon
+  -->
+    <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml" />
+
+    <!-- 
+    - custom css link
+  -->
+    <link rel="stylesheet" href="./assets/css/style.css" />
+
+    <!-- 
+    - google font link
+  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Catamaran:wght@600;700;800;900&family=Rubik:wght@400;500;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- 
+    - preload img
+  -->
+    <link rel="preload" as="image" href="./assets/images/hero-banner.png" />
+    <link rel="preload" as="image" href="./assets/images/hero-circle-one.png" />
+    <link rel="preload" as="image" href="./assets/images/hero-circle-two.png" />
+    <link rel="preload" as="image" href="./assets/images/heart-rate.svg" />
+    <link rel="preload" as="image" href="./assets/images/calories.svg" />
+  </head>
+
+  <body id="top">
+    <!-- - header -->
+
+    <header class="header" data-header>
+      <div class="container">
+        <a href="#" class="logo">
+          <span class="span">Pullenta</span>
+        </a>
+
+        <nav class="navbar" data-navbar>
+          <button
+            class="nav-close-btn"
+            aria-label="close menu"
+            data-nav-toggler
+          >
+            <ion-icon name="close-sharp" aria-hidden="true"></ion-icon>
+          </button>
+
+          <ul class="navbar-list">
+            <li>
+              <a href="#home" class="navbar-link active" data-nav-link
+                >Inicio</a
+              >
+            </li>
+
+            <li>
+              <a href="#about" class="navbar-link" data-nav-link
+                >Sobre Nosotros</a
+              >
+            </li>
+
+            <li>
+              <a href="#class" class="navbar-link" data-nav-link>Clases</a>
+            </li>
+
+            <li>
+              <a href="#blog" class="navbar-link" data-nav-link>Blog</a>
+            </li>
+
+            <li>
+              <a href="#" class="navbar-link" data-nav-link>Contacto</a>
+            </li>
+          </ul>
+        </nav>
+
+        <a href="#" class="btn btn-secondary">Empezar ahora</a>
+
+        <button class="nav-open-btn" aria-label="open menu" data-nav-toggler>
+          <span class="line"></span>
+          <span class="line"></span>
+          <span class="line"></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <article>
+        <!-- 
+        - #hero
+      -->
+
+        <section
+          class="section hero bg-dark has-after has-bg-image"
+          id="home"
+          aria-label="hero"
+          data-section
+          style="background-image: url(&quot;./assets/images/hero-bg.png&quot;)"
+        >
+          <div class="container">
+            <div class="hero-content">
+              <p class="hero-subtitle">
+                <strong class="strong">Mens sana</strong> in corpore sano
+              </p>
+
+              <h1 class="h1 hero-title">Trabaja duro para vivir mejor</h1>
+
+              <p class="section-text">
+                Mantenerse activo no solo transforma tu cuerpo, sino también tu
+                mente. Aquí encontrarás un espacio donde el esfuerzo diario se
+                traduce en fuerza, salud y bienestar. Súmate a nuestro club y
+                descubre cómo cada entrenamiento te acerca a la mejor versión de
+                ti mismo.
+              </p>
+
+              <a href="#" class="btn btn-primary">Empeza hoy</a>
+            </div>
+
+            <div class="hero-banner">
+              <img
+                src="./assets/images/hero-banner.png"
+                width="660"
+                height="753"
+                alt="hero banner"
+                class="w-100"
+              />
+
+              <img
+                src="./assets/images/heart-rate.svg"
+                width="255"
+                height="270"
+                alt="heart rate"
+                class="abs-img abs-img-1"
+              />
+              <img
+                src="./assets/images/calories.svg"
+                width="348"
+                height="224"
+                alt="calories"
+                class="abs-img abs-img-2"
+              />
+            </div>
+          </div>
+        </section>
+
+        <!-- 
+        - #sobre 
+      -->
+
+        <section class="section about" id="about" aria-label="about">
+          <div class="container">
+            <div class="about-banner has-after">
+              <img
+                src="./assets/images/about-banner.png"
+                width="660"
+                height="648"
+                loading="lazy"
+                alt="about banner"
+                class="w-100"
+              />
+
+              <img
+                src="./assets/images/about-circle-one.png"
+                width="660"
+                height="534"
+                loading="lazy"
+                aria-hidden="true"
+                alt=""
+                class="circle circle-1"
+              />
+              <img
+                src="./assets/images/about-circle-two.png"
+                width="660"
+                height="534"
+                loading="lazy"
+                aria-hidden="true"
+                alt=""
+                class="circle circle-2"
+              />
+
+              <img
+                src="./assets/images/fitness.png"
+                width="650"
+                height="154"
+                loading="lazy"
+                alt="fitness"
+                class="abs-img w-100"
+              />
+            </div>
+
+            <div class="about-content">
+              <p class="section-subtitle">Sobre Nosotros</p>
+
+              <h2 class="h2 section-title">Bienvenido a tu gimnasio</h2>
+
+              <p class="section-text">
+                En Pullenta, cada entrenamiento está pensado para que alcances
+                tu mejor versión. Nuestros espacios y programas se adaptan a ti,
+                combinando fuerza, resistencia y bienestar en cada sesión.
+                Descubre cómo un entrenamiento constante puede transformar tu
+                cuerpo y tu mente. Con nuestro equipo de profesionales, cada
+                movimiento cuenta y cada esfuerzo te acerca a tus objetivos.
+              </p>
+
+              <p class="section-text">
+                Cada entrenamiento está diseñado para adaptarse a tu ritmo y
+                objetivos. Nuestro equipo te acompaña en cada paso, asegurando
+                que cada esfuerzo se traduzca en fuerza, energía y resultados
+                reales.
+              </p>
+
+              <div class="wrapper">
+                <div class="about-coach">
+                  <figure class="coach-avatar">
+                    <img
+                      src="./assets/images/about-coach.jpg"
+                      width="65"
+                      height="65"
+                      loading="lazy"
+                      alt="Trainer"
+                    />
+                  </figure>
+
+                  <div>
+                    <h3 class="h3 coach-name">Tonny Robbins</h3>
+
+                    <p class="coach-title">Nuestro profe</p>
+                  </div>
+                </div>
+
+                <a href="#" class="btn btn-primary">Ver Más</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 
+        - video
+      -->
+
+        <section class="section video" aria-label="video">
+          <div class="container">
+            <div
+              class="video-card has-before has-bg-image"
+              style="
+                background-image: url(&quot;./assets/images/video-banner.jpg&quot;);
+              "
+            >
+              <h2 class="h2 card-title">Calistenia & Pesas</h2>
+
+              <p class="card-title">Combina lo mejor de ambos mundos</p>
+
+              <a
+                href="https://www.youtube.com/watch?v=p4I29VrT1DA"
+                class="btn-link has-before"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Ver Más
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- 
+        - #clases 
+      -->
+
+        <section
+          class="section class bg-dark has-bg-image"
+          id="class"
+          aria-label="class"
+          style="
+            background-image: url(&quot;./assets/images/classes-bg.png&quot;);
+          "
+        >
+          <div class="container">
+            <p class="section-subtitle">Nuestras clases</p>
+
+            <h2 class="h2 section-title text-center">
+              Nuestros entrenamientos garantizan resultados
+            </h2>
+
+            <ul class="class-list has-scrollbar">
+              <!-- Tarjeta 1 - Clase completa 100% -->
+              <li class="scrollbar-item">
+                <div class="class-card">
+                  <figure
+                    class="card-banner img-holder"
+                    style="--width: 416; --height: 240"
+                  >
+                    <img
+                      src="./assets/images/class-1.jpg"
+                      width="416"
+                      height="240"
+                      loading="lazy"
+                      alt="Weight Lifting"
+                      class="img-cover"
+                    />
+                  </figure>
+
+                  <div class="card-content">
+                    <div class="title-wrapper">
+                      <h3 class="h3">
+                        <a href="#" class="card-title">Weight Lifting</a>
+                      </h3>
+                    </div>
+
+                    <p class="card-text">
+                      Fortalece tus músculos y mejora tu resistencia con
+                      entrenamientos de pesas diseñados para todos los niveles.
+                    </p>
+
+                    <div class="card-progress">
+                      <div class="progress-wrapper">
+                        <p class="progress-label">Clase completa</p>
+                        <span class="progress-value">100%</span>
+                      </div>
+                      <div class="progress-bg">
+                        <div class="progress-bar" style="width: 100%"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              <!-- Tarjeta 2 - Clase completa 100% -->
+              <li class="scrollbar-item">
+                <div class="class-card">
+                  <figure
+                    class="card-banner img-holder"
+                    style="--width: 416; --height: 240"
+                  >
+                    <img
+                      src="./assets/images/class-2.jpg"
+                      width="416"
+                      height="240"
+                      loading="lazy"
+                      alt="HIIT & Cardio"
+                      class="img-cover"
+                    />
+                  </figure>
+
+                  <div class="card-content">
+                    <div class="title-wrapper">
+                      <h3 class="h3">
+                        <a href="#" class="card-title">HIIT & Cardio</a>
+                      </h3>
+                    </div>
+
+                    <p class="card-text">
+                      Quema grasa y mejora tu condición cardiovascular con
+                      entrenamientos intensos y efectivos.
+                    </p>
+
+                    <div class="card-progress">
+                      <div class="progress-wrapper">
+                        <p class="progress-label">Clase completa</p>
+                        <span class="progress-value">100%</span>
+                      </div>
+                      <div class="progress-bg">
+                        <div class="progress-bar" style="width: 100%"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              <!-- Tarjeta 3 - Cupos disponibles 50% -->
+              <li class="scrollbar-item">
+                <div class="class-card">
+                  <figure
+                    class="card-banner img-holder"
+                    style="--width: 416; --height: 240"
+                  >
+                    <img
+                      src="./assets/images/class-3.jpg"
+                      width="416"
+                      height="240"
+                      loading="lazy"
+                      alt="Calistenia"
+                      class="img-cover"
+                    />
+                  </figure>
+
+                  <div class="card-content">
+                    <div class="title-wrapper">
+                      <h3 class="h3">
+                        <a href="#" class="card-title">Calistenia</a>
+                      </h3>
+                    </div>
+
+                    <p class="card-text">
+                      Entrena con tu propio peso corporal y mejora fuerza,
+                      movilidad y control en cada movimiento.
+                    </p>
+
+                    <div class="card-progress">
+                      <div class="progress-wrapper">
+                        <p class="progress-label">Cupos disponibles</p>
+                        <span class="progress-value">50%</span>
+                      </div>
+                      <div class="progress-bg">
+                        <div class="progress-bar" style="width: 50%"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              <!-- Tarjeta 4 - Cupos disponibles 60% -->
+              <li class="scrollbar-item">
+                <div class="class-card">
+                  <figure
+                    class="card-banner img-holder"
+                    style="--width: 416; --height: 240"
+                  >
+                    <img
+                      src="./assets/images/class-4.jpg"
+                      width="416"
+                      height="240"
+                      loading="lazy"
+                      alt="Functional Training"
+                      class="img-cover"
+                    />
+                  </figure>
+
+                  <div class="card-content">
+                    <div class="title-wrapper">
+                      <h3 class="h3">
+                        <a href="#" class="card-title">Functional Training</a>
+                      </h3>
+                    </div>
+
+                    <p class="card-text">
+                      Movimientos funcionales para mejorar fuerza, estabilidad y
+                      coordinación en tu vida diaria y deporte.
+                    </p>
+
+                    <div class="card-progress">
+                      <div class="progress-wrapper">
+                        <p class="progress-label">Cupos disponibles</p>
+                        <span class="progress-value">60%</span>
+                      </div>
+                      <div class="progress-bg">
+                        <div class="progress-bar" style="width: 60%"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- 
+        - Blog 
+      -->
+
+        <section class="section blog" id="blog" aria-label="blog">
+          <div class="container">
+            <p class="section-subtitle">Nuestro Blog</p>
+
+            <h2 class="h2 section-title text-center">
+              Descubre los últimos consejos, entrenamientos y novedades para
+              alcanzar tus metas
+            </h2>
+
+            <ul class="blog-list has-scrollbar">
+              <!-- Tarjeta 1 -->
+              <li class="scrollbar-item">
+                <div class="blog-card">
+                  <div
+                    class="card-banner img-holder"
+                    style="--width: 440; --height: 270"
+                  >
+                    <img
+                      src="./assets/images/blog-1.jpg"
+                      width="440"
+                      height="270"
+                      loading="lazy"
+                      alt="Ir al gimnasio por primera vez"
+                      class="img-cover"
+                    />
+                    <time class="card-meta" datetime="2026-02-10"
+                      >16/11/2025</time
+                    >
+                  </div>
+
+                  <div class="card-content">
+                    <h3 class="h3">
+                      <a href="#" class="card-title"
+                        >Ir al gimnasio por primera vez</a
+                      >
+                    </h3>
+
+                    <p class="card-text">
+                      Si es tu primera vez en el gimnasio, te damos consejos
+                      prácticos para empezar con seguridad y confianza. Aprende
+                      a usar los equipos y a planificar tu entrenamiento desde
+                      el primer día.
+                    </p>
+
+                    <a href="#" class="btn-link has-before">Leer más</a>
+                  </div>
+                </div>
+              </li>
+
+              <!-- Tarjeta 2 -->
+              <li class="scrollbar-item">
+                <div class="blog-card">
+                  <div
+                    class="card-banner img-holder"
+                    style="--width: 440; --height: 270"
+                  >
+                    <img
+                      src="./assets/images/blog-2.jpg"
+                      width="440"
+                      height="270"
+                      loading="lazy"
+                      alt="Acumula fuerza con entrenamientos efectivos"
+                      class="img-cover"
+                    />
+                    <time class="card-meta" datetime="2026-02-11"
+                      >11/01/2026</time
+                    >
+                  </div>
+
+                  <div class="card-content">
+                    <h3 class="h3">
+                      <a href="#" class="card-title"
+                        >Acumula fuerza con entrenamientos efectivos</a
+                      >
+                    </h3>
+
+                    <p class="card-text">
+                      Mejora tu rendimiento con rutinas diseñadas para
+                      desarrollar fuerza y resistencia de manera progresiva.
+                      Descubre cómo cada sesión puede acercarte a tus objetivos.
+                    </p>
+
+                    <a href="#" class="btn-link has-before">Leer más</a>
+                  </div>
+                </div>
+              </li>
+
+              <!-- Tarjeta 3 -->
+              <li class="scrollbar-item">
+                <div class="blog-card">
+                  <div
+                    class="card-banner img-holder"
+                    style="--width: 440; --height: 270"
+                  >
+                    <img
+                      src="./assets/images/blog-3.jpg"
+                      width="440"
+                      height="270"
+                      loading="lazy"
+                      alt="Movilidad y bienestar: tu camino hacia la salud"
+                      class="img-cover"
+                    />
+                    <time class="card-meta" datetime="2026-02-12"
+                      >20/12/2025</time
+                    >
+                  </div>
+
+                  <div class="card-content">
+                    <h3 class="h3">
+                      <a href="#" class="card-title"
+                        >Movilidad y bienestar: tu camino hacia la salud</a
+                      >
+                    </h3>
+
+                    <p class="card-text">
+                      Aprende ejercicios de movilidad y estiramiento que
+                      fortalecen tu cuerpo y previenen lesiones. Ideal para
+                      complementar cualquier rutina y mantener tu cuerpo en
+                      equilibrio.
+                    </p>
+
+                    <a href="#" class="btn-link has-before">Leer más</a>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </section>
+      </article>
+    </main>
+
+    <!-- 
+    - #Footer
+  -->
+
+    <footer class="footer">
+      <div
+        class="section footer-top bg-dark has-bg-image"
+        style="background-image: url(&quot;./assets/images/footer-bg.png&quot;)"
+      >
+        <div class="container">
+          <div class="footer-brand">
+            <a href="#" class="logo">
+              <span class="span">Pullenta</span>
+            </a>
+
+            <p class="footer-brand-text">
+              Mejora tu fuerza y coordinación con entrenamientos diseñados para
+              fortalecer todo tu cuerpo, aumentar tu resistencia y optimizar tu
+              movilidad.
+            </p>
+            <p class="footer-brand-text">Horarios:</p>
+
+            <div class="wrapper">
+              <img
+                src="./assets/images/footer-clock.png"
+                width="34"
+                height="34"
+                loading="lazy"
+                alt="Clock"
+              />
+
+              <ul class="footer-brand-list">
+                <li>
+                  <p class="footer-brand-title">Lun – Vie</p>
+
+                  <p>7:00Am - 23:00Pm</p>
+                </li>
+
+                <li>
+                  <p class="footer-brand-title">Sábados</p>
+
+                  <p>7:00Am - 14:00Pm</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <ul class="footer-list">
+            <li>
+              <p class="footer-list-title has-before">Accesos Rápidos</p>
+            </li>
+
+            <li>
+              <a href="#" class="footer-link">Inicio</a>
+            </li>
+
+            <li>
+              <a href="#" class="footer-link">Sobre Nosotros</a>
+            </li>
+
+            <li>
+              <a href="#" class="footer-link">Clases</a>
+            </li>
+
+            <li>
+              <a href="#" class="footer-link">Blog</a>
+            </li>
+
+            <li>
+              <a href="#" class="footer-link">Contacto</a>
+            </li>
+          </ul>
+
+          <ul class="footer-list">
+            <li>
+              <p class="footer-list-title has-before">Contacto</p>
+            </li>
+
+            <li class="footer-list-item">
+              <div class="icon">
+                <ion-icon name="location" aria-hidden="true"></ion-icon>
+              </div>
+
+              <address class="address footer-link">
+                Calle Libertad ,Mendoza, Argentina
+              </address>
+            </li>
+
+            <li class="footer-list-item">
+              <div class="icon">
+                <ion-icon name="call" aria-hidden="true"></ion-icon>
+              </div>
+
+              <div>
+                <a href="tel:18001213637" class="footer-link">434345456</a>
+
+                <a href="tel:+915552348765" class="footer-link"
+                  >+54 9 261 653-6895</a
+                >
+              </div>
+            </li>
+
+            <li class="footer-list-item">
+              <div class="icon">
+                <ion-icon name="mail" aria-hidden="true"></ion-icon>
+              </div>
+
+              <div>
+                <a href="mailto:info@fitlife.com" class="footer-link"
+                  >info@pullenta.com</a
+                >
+
+                <a href="mailto:services@fitlife.com" class="footer-link"
+                  >contacto@pullenta.com</a
+                >
+              </div>
+            </li>
+          </ul>
+
+          <ul class="footer-list">
+            <li>
+              <p class="footer-list-title has-before">Ofertas y novedades</p>
+            </li>
+
+            <li>
+              <form action="" class="footer-form">
+                <input
+                  type="email"
+                  name="email_address"
+                  aria-label="email"
+                  placeholder="Tu correo"
+                  required
+                  class="input-field"
+                />
+
+                <button
+                  type="submit"
+                  class="btn btn-primary"
+                  aria-label="Submit"
+                >
+                  <ion-icon
+                    name="chevron-forward-sharp"
+                    aria-hidden="true"
+                  ></ion-icon>
+                </button>
+              </form>
+            </li>
+
+            <li>
+              <ul class="social-list">
+                <li>
+                  <a href="#" class="social-link">
+                    <ion-icon name="logo-facebook"></ion-icon>
+                  </a>
+                </li>
+
+                <li>
+                  <a href="#" class="social-link">
+                    <ion-icon name="logo-instagram"></ion-icon>
+                  </a>
+                </li>
+
+                <li>
+                  <a href="#" class="social-link">
+                    <ion-icon name="logo-twitter"></ion-icon>
+                  </a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container">
+          <p class="copyright">
+            &copy;2026 sitio desarrollado por
+            <a
+              href="https://github.com/diazlucasmartin"
+              target="_blank"
+              class="copyright-link"
+              >Díaz Lucas Martín</a
+            >
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- 
+    - btn top
+   -->
+
+    <a
+      href="#top"
+      class="back-top-btn"
+      aria-label="back to top"
+      data-back-top-btn
+    >
+      <ion-icon name="caret-up-sharp" aria-hidden="true"></ion-icon>
+    </a>
+
+    <!-- 
+    - custom js link
+    Custom JavaScript
+    - Este script contiene la lógica personalizada de la web (interacciones, animaciones, sliders, etc.)
+    - Se carga con "defer" para ejecutarse solo después de que el HTML se haya cargado completamente
+   -->
+    <script src="./assets/js/script.js" defer></script>
+
+    <!-- 
+    Ionicons - Librería de iconos vectoriales
+  - Primer script: versión moderna con ES Modules (type="module") para navegadores modernos
+  - Segundo script: versión compatible con navegadores antiguos (nomodule)
+  - Permite usar iconos de Ionicons en toda la web de manera confiable
+  -->
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>
